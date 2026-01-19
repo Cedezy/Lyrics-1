@@ -27,8 +27,8 @@ const App = () => {
         { image: image1, name: 'Liked Songs', count: '3,388 songs', active: true },
         { image: image2, name: 'Your Episodes', count: '7 Saved & downloaded episodes' },
         { image: image3, name: 'Design Podcasts', count: '9 playlists' },
-        { image: image4, name: 'slowcore', count: 'Spotify' },
-        { image: image5, name: 'wavy summer mixtape Vol. 1', count: 'Beck' },
+        { image: image4, name: 'What if?', count: 'Spotify' },
+        { image: image5, name: 'Unang relapse sa 2026', count: 'Beck' },
     ];
 
     useEffect(() => {
@@ -58,8 +58,7 @@ const App = () => {
             behavior: 'smooth',
             });
         }
-    }, [currentLine]);
-
+    }, [currentLine]);  
 
     return (
         <div className="flex h-screen bg-black text-white font-sans">
